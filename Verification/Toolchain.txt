@@ -1,0 +1,4 @@
+Lean 4.36.0, darwin_aarch64
+Local lean executable SHA-256 a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Compiler digest is specific to the recorded architecture.

@@ -1,0 +1,35 @@
+Git tree bfc85f92f9b4bb369dd488316342444b3da4a666 verified 1215 Lean sources.
+Required for Result
+OAI 1081 files 8202423 bytes 1081 key markers
+Glazer except OAI 124 files 1232706 bytes 124 key markers
+Local 16 files 74480 bytes 16 key markers
+Total 1221 files 9509609 bytes 1221 key markers
+Inspect GridHex 28 elab "gridHex% " s:str : term => do
+Inspect GridBlocks 42 elab "gridBlocks% " s:str : term => do
+Inspect OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.Round.Numerics 49 local macro "compare_logs" : tactic =>
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Defs 41
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Defs 52
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Defs 54
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Defs 66
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.NF 28
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Basic 19
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Det 24
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws 25
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Operations 19
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Arith.Gauge.Exact 28
+Inspect OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore 37 opaque evalBundle : {f : G → ℕ // ∀ g, f g = g.c * s.T^g.t * s.B g.b * s.N^g.n} :=
+Inspect OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound 394 syntax (name := diagBound) "diag_bound " term:max (" [" term,* "]" (" [" term,* "]")?)? : tactic
+Inspect OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound 396 elab_rules : tactic
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock 110
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock 115
+Reviewed local mathematical System OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorRound 60
+Inspect OAI.NumberTheory.Transcendence.Shared.GenericPoint 301 syntax (name := genericPoint) "generic_point " (num ppSpace)? ident " => " tacticSeq : tactic
+Inspect OAI.NumberTheory.Transcendence.Shared.GenericPoint 303 @[tactic genericPoint, incremental]
+Inspect OAI.NumberTheory.Transcendence.Shared.GenericPoint 318 elab:max "event_here " id:ident ppSpace h:term:max : term => do
+Inspect OAI.NumberTheory.Transcendence.Shared.GenericPoint 328 elab "it_suffices_eventually " id:ident : tactic => withMainContext do
+Inspect OAI.NumberTheory.Transcendence.Arith.Scl 975 syntax (name := tacticScl)
+Inspect OAI.NumberTheory.Transcendence.Arith.Scl 993 @[tactic tacticScl] def evalScl : Tactic := fun stx => withMainContext do
+Inspect OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.Geometry.Tactic 23 scoped syntax &"pulse_bound " term:max (colGt &" unfold " "[" ident,* "]")?
+Inspect OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.Geometry.Tactic 26 macro_rules
+Unresolved critical tokens 0
+Exact prefix and theorem statement match the supplied file. No dependence on the placeholder.

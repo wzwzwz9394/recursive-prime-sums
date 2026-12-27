@@ -1,0 +1,5 @@
+'GoldbachOpenAI.rh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachOpenAI.grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a397903.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.S_oeis_a397903.main (p : ℕ) :
+  Nat.Prime p → 23 < p → ∃ s, (s.card = 2 ∨ s.card = 3) ∧ s.sum id = p ∧ ∀ q ∈ s, RecursivePrime q

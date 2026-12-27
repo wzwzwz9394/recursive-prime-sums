@@ -1,0 +1,12 @@
+2026-12-27T15:09:07+08:00
+Finite397903            16 /   16 done
+Assembly                32 /   32 done
+Fourier397903           68 /   68 done
+OneGap                  54 /   54 done
+SharpWave               83 /   83 done
+Conditional397903      138 /  138 done
+GoldbachOpenAI        1082 / 1082 done
+Result                1221 / 1221 done
+Glazer/OAI/ successful invocations 1081 seconds 2044.0 median 1.5 recorded waits 270.2
+Glazer/ successful invocations 125 seconds 572.0 median 3.8 recorded waits 218.1
+Proof/ successful invocations 17 seconds 178.2 median 8.8 recorded waits 465.6

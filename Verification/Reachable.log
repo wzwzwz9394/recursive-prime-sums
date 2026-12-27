@@ -1,0 +1,1 @@
+root=OMA.S_oeis_a397903.main declarations=141167 axioms=#[Quot.sound, Classical.choice, propext]

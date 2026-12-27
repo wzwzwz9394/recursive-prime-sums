@@ -1,0 +1,6 @@
+Reference serial compiler invocation after flattening the two source roots into this project.
+The environment search path is constructed in Replay.py.
+
+lean -j1 -M6400 -DautoImplicit=true -R . -o .replay/lib/Result.olean Result.lean
+
+The reference Result.lean build finished with exit code 0 in 9.21 s under the 6400 MB limit. The initial 6000 MB trial reached its per-process memory limit.

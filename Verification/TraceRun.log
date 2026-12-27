@@ -1,0 +1,8 @@
+Checked through Result 1221
+2026-12-27T15:39:47 FINAL EXCLUSIVE 8000 MB 35.639 (2, 12.09, 12996.75, 21070958, 0, 0)
+2026-12-27T15:39:47 TRACE SINGLE 2 35.62 12.09 12996.75 21070958
+2026-12-27T15:39:47 START Reachable.lean wait 0.1
+2026-12-27T15:39:47 TRACE PRESSURE 2 35.76287841796875 11.95 12996.75 21070958
+2026-12-27T15:40:08 END 0 Reachable.lean elapsed 21.1 job peak GiB 7.677
+root=OMA.S_oeis_a397903.main declarations=141167 axioms=#[Quot.sound, Classical.choice, propext]
+Lean exit code 0

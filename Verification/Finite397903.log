@@ -1,0 +1,1 @@
+'A397903.finiteSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
